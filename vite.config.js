@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
-  base: "/AppCompras/", // 👈 nombre exacto de tu repo con slashes
+  base: "/ListaCompras/", // 👈 nombre exacto de tu repo con slashes
   plugins: [
     react(),
     VitePWA({
@@ -26,5 +26,6 @@ export default defineConfig({
   ],
   build: {
     outDir: "docs",
+    publicDir: "docs",
   },
 });
